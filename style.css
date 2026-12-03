@@ -1,0 +1,289 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Quicksand', sans-serif;
+    background: linear-gradient(
+        135deg,
+        #fff0ed,
+        #fff7e9,
+        #f8e9f2
+    );
+    color: #765b62;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+    margin: auto;
+    padding: 40px 20px;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+.top-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #c58b91;
+    margin-bottom: 25px;
+}
+
+/* MAIN CARD */
+
+.main-card {
+    width: 100%;
+    background: rgba(255,255,255,.82);
+    border: 1px solid rgba(255,255,255,.95);
+    border-radius: 30px;
+    padding: 40px 25px;
+    box-shadow: 0 15px 50px rgba(176,119,139,.13);
+    backdrop-filter: blur(15px);
+    transition: padding .35s ease;
+}
+
+.illustration {
+    font-size: 65px;
+    margin-bottom: 20px;
+    animation: float 3s ease-in-out infinite;
+}
+
+.small-text {
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #bd8993;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    color: #c77d8c;
+    margin-bottom: 12px;
+}
+
+.recipient {
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.recipient span {
+    font-weight: 700;
+    color: #d17f91;
+}
+
+.clock {
+    font-size: 35px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #97727d;
+    margin-bottom: 5px;
+}
+
+.date {
+    font-size: 12px;
+    color: #b3949d;
+}
+
+/* MESSAGE BUTTON */
+
+.message-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 27px;
+    padding: 14px 30px;
+    min-width: 235px;
+    border: 0;
+    border-radius: 999px;
+
+    background: linear-gradient(
+        135deg,
+        #df9aaa,
+        #c985a1
+    );
+
+    color: #fff;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+
+    box-shadow: 0 8px 20px rgba(201,133,161,.25);
+
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease;
+}
+
+.message-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 11px 24px rgba(201,133,161,.32);
+}
+
+.message-button:active {
+    transform: scale(.98);
+}
+
+/* MESSAGE PANEL */
+
+.message-panel {
+    display: none;
+    width: 100%;
+    padding: 0 4px;
+    animation: revealMessage .45s ease both;
+}
+
+.message-panel.open {
+    display: block;
+}
+
+.divider {
+    margin: 29px auto 23px;
+    width: 70%;
+    height: 1px;
+    background: #f0dce1;
+    position: relative;
+}
+
+.divider span {
+    position: absolute;
+    top: -13px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #fff;
+    padding: 0 12px;
+    color: #d78b9a;
+    font-size: 20px;
+}
+
+.message {
+    font-size: 15px;
+    line-height: 1.9;
+    max-width: 390px;
+    margin: auto;
+    color: #866b73;
+    white-space: pre-line;
+}
+
+.signature {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 15px;
+    margin-top: 25px;
+    color: #c47d8d;
+    padding-bottom: 5px;
+}
+
+/* FOOTER */
+
+footer {
+    margin-top: 40px;
+    font-size: 12px;
+    color: #bc929c;
+}
+
+/* FLOATING DECORATION */
+
+.floating {
+    position: fixed;
+    color: rgba(207,139,160,.3);
+    pointer-events: none;
+    animation: float 4s ease-in-out infinite;
+}
+
+.heart {
+    font-size: 35px;
+    top: 15%;
+    left: 8%;
+}
+
+.star {
+    font-size: 30px;
+    bottom: 20%;
+    right: 10%;
+    animation-delay: 1s;
+}
+
+.background-decoration .floating:nth-child(3) {
+    top: 70%;
+    left: 12%;
+    animation-delay: 2s;
+}
+
+.background-decoration .floating:nth-child(4) {
+    top: 20%;
+    right: 12%;
+    animation-delay: 1.5s;
+}
+
+/* ANIMATIONS */
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(.85);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes revealMessage {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 480px) {
+
+    .container {
+        padding: 30px 15px;
+    }
+
+    .main-card {
+        padding: 35px 20px;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    .clock {
+        font-size: 29px;
+    }
+
+    .message-button {
+        min-width: 215px;
+    }
+
+}

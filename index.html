@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fff0ed">
+
+    <title>A Little Hello For You ❤️</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="background-decoration">
+        <span class="floating heart">♡</span>
+        <span class="floating star">✦</span>
+        <span class="floating heart">♥</span>
+        <span class="floating star">✧</span>
+    </div>
+
+    <main class="container">
+
+        <div class="top-label">
+            ✿ A LITTLE HELLO FOR YOU ✿
+        </div>
+
+        <section class="main-card">
+
+            <div class="illustration" id="illustration">
+                ☀️
+            </div>
+
+            <p class="small-text" id="greeting-label">
+                A special message for you
+            </p>
+
+            <h1 id="greeting-title">
+                Good Morning!
+            </h1>
+
+            <p class="recipient">
+                Hello, <span id="recipient">Bungsu</span> ❤️
+            </p>
+
+            <div class="clock" id="clock">
+                00:00:00
+            </div>
+
+            <p class="date" id="date">
+                Loading date...
+            </p>
+
+            <!-- TOMBOL PESAN -->
+            <button class="message-button"
+                    id="messageButton"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="messagePanel">
+
+                <span>💌</span>
+                <span>Open Your Message</span>
+
+            </button>
+
+            <!-- PESAN TERSEMBUNYI -->
+            <div class="message-panel"
+                 id="messagePanel"
+                 aria-hidden="true">
+
+                <div class="divider">
+                    <span>♡</span>
+                </div>
+
+                <p class="message" id="message"></p>
+
+                <p class="signature">
+                    With love, <span id="sender">Sulung</span> ♡
+                </p>
+
+            </div>
+
+        </section>
+
+        </div>
+
+        <footer>
+            Made with ♡ just for you.
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
